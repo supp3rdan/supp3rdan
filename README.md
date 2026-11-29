@@ -18,7 +18,7 @@ Hoje meu foco é o desenvolvimento **full stack com React, Next.js e TypeScript*
 
 | Projeto | O que é | Stack | Links |
 |---|---|---|---|
-| 💅 **[Studio Manager](https://github.com/supp3rdan/studio-manager)** | Sistema de agendamento para profissionais de beleza (cílios, sobrancelhas e depilação). Projeto do meu TCC. | Next.js · TypeScript · Supabase · Tailwind | [Acessar](https://studio-manager-three.vercel.app) |
+| 💅 **[Studio Manager](https://github.com/supp3rdan/studio-manager)** | Sistema de agendamento para profissionais de beleza (cílios, sobrancelhas e depilação). | Next.js · TypeScript · Supabase · Tailwind | [Acessar](https://studio-manager-three.vercel.app) |
 | 📐 **[Proff](https://github.com/supp3rdan/Proff)** | Gera plano de aula, slides e prova com gabarito de Matemática do Ensino Médio usando APIs gratuitas de IA. | Node.js · JavaScript · LLMs | [Acessar](https://supp3rdan.github.io/Proff/) |
 | 🏋️ **[Personal](https://github.com/supp3rdan/Personal)** | App (PWA) de Treino ABC de musculação, com timer de descanso, histórico de cargas e uso 100% offline. | React · Vite · Tailwind | [Acessar](https://supp3rdan.github.io/Personal/) |
 
@@ -29,7 +29,6 @@ Hoje meu foco é o desenvolvimento **full stack com React, Next.js e TypeScript*
 - 🧑‍💻 Desenvolvimento Full Stack com **Next.js** e **TypeScript**
 - 🗄️ Modelagem de dados e autenticação com **Supabase**
 - 🤖 Integração de **LLMs** em aplicações web
-- 🎓 Meu TCC: o **Studio Manager**
 
 ---
 
