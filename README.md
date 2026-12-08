@@ -1,50 +1,37 @@
 <div align="center">
 
 <a href="https://github.com/supp3rdan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&pause=900&color=94E2D5&center=true&vCenter=true&width=480&lines=Ol%C3%A1!+Eu+sou+o+Danrley+%F0%9F%91%8B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&pause=900&color=94E2D5&center=true&vCenter=true&width=480&lines=Ol%C3%A1!+Eu+sou+o+Danrley+%F0%9F%91%8B" alt="Olá! Eu sou o Danrley" />
 </a>
 
 </div>
 
 # Sobre mim
 
-Sou **Danrley Carvalho dos Santos**, licenciado em **computação** em uma universidade Estadual. Gosto de transformar problemas do dia a dia em produtos web: sistemas de agendamento, ferramentas para professores e apps que funcionam direto no celular.
+Sou **Danrley Carvalho dos Santos**, licenciado em **Computação** em uma universidade estadual. Transformo problemas do dia a dia em produtos web: sistemas de agendamento, ferramentas para professores, finanças da família e apps que funcionam direto no celular.
 
-Hoje meu foco é o desenvolvimento **full stack com React, Next.js e TypeScript**, banco de dados com **Supabase/PostgreSQL** e o uso de **IA generativa** dentro de aplicações reais.
+Trabalho com desenvolvimento **full stack com React, Next.js e TypeScript**, banco de dados com **Supabase/PostgreSQL** e **IA generativa** dentro de aplicações reais.
+
+📍 **Itacoatiara-AM, Brasil** · Disponível para **projetos freelance** e **oportunidades full stack**.
 
 ---
 
 ## 🚀 Projetos em destaque
 
-| Projeto | O que é | Stack | Links |
+| Projeto | O que resolve | Stack | Links |
 |---|---|---|---|
-| 💅 **[Studio Manager](https://github.com/supp3rdan/studio-manager)** | Sistema de agendamento para profissionais de beleza (cílios, sobrancelhas e depilação). | Next.js · TypeScript · Supabase · Tailwind | [Acessar](https://studio-manager-three.vercel.app) |
-| 📐 **[Proff](https://github.com/supp3rdan/Proff)** | Gera plano de aula, slides e prova com gabarito de Matemática do Ensino Médio usando APIs gratuitas de IA. | Node.js · JavaScript · LLMs | [Acessar](https://supp3rdan.github.io/Proff/) |
-| 🏋️ **[Personal](https://github.com/supp3rdan/Personal)** | App (PWA) de Treino ABC de musculação, com timer de descanso, histórico de cargas e uso 100% offline. | React · Vite · Tailwind | [Acessar](https://supp3rdan.github.io/Personal/) |
+| 💅 **[Studio Manager](https://github.com/supp3rdan/studio-manager)** | Profissionais de beleza recebem agendamentos por um link próprio e controlam agenda, clientes e faturamento em um só lugar. | Next.js · TypeScript · Supabase · Tailwind | [Acessar](https://studio-manager-three.vercel.app) |
+| 📐 **[Proff](https://github.com/supp3rdan/Proff)** | Professores de Matemática do Ensino Médio geram plano de aula, slides e prova com gabarito conferido em minutos, alinhados à BNCC. | Node.js · JavaScript · Supabase · LLMs | [Acessar](https://proff-math.vercel.app) |
+| 💰 **[Nosso Bolso](https://github.com/supp3rdan/Nosso-bolso)** | Famílias organizam dívidas compartilhadas, parcelas e pagamentos sabendo quem deve quanto, com a divisão explicada até o centavo. | Next.js · TypeScript · Supabase · RLS | [Acessar](https://nosso-bolso-f55l.vercel.app) |
+| 🏋️ **[Personal](https://github.com/supp3rdan/Personal)** | Quem treina musculação acompanha o Treino ABC no celular, com timer de descanso e histórico de cargas, mesmo sem internet. | React · Vite · Tailwind · PWA | [Acessar](https://supp3rdan.github.io/Personal/) |
 
 ---
 
 ## 🎯 No momento estou focado em
 
-- 🧑‍💻 Desenvolvimento Full Stack com **Next.js** e **TypeScript**
-- 🗄️ Modelagem de dados e autenticação com **Supabase**
+- 🧑‍💻 Desenvolvimento full stack com **Next.js** e **TypeScript**
+- 🗄️ Modelagem de dados, autenticação e segurança com **Supabase** (RLS)
 - 🤖 Integração de **LLMs** em aplicações web
-
----
-
-## 📊 Métricas do GitHub
-
-<div align="center">
-
-<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Detalhes do perfil" width="100%" />
-
-<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Linguagens por repositório" width="49%" />
-<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens por commits" width="49%" />
-
-<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub" width="49%" />
-<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="Horário mais produtivo" width="49%" />
-
-</div>
 
 ---
 
@@ -88,19 +75,21 @@ Hoje meu foco é o desenvolvimento **full stack com React, Next.js e TypeScript*
 
 ---
 
-## 🤝 Contato
+## Contato
 
-<!--
-  Descomente e preencha os badges abaixo com seus links:
+- 💼 **LinkedIn:** [ADICIONAR LINKEDIN AQUI]
+- ✉️ **E-mail:** [ADICIONAR E-MAIL AQUI]
+- 🐙 **GitHub:** [github.com/supp3rdan](https://github.com/supp3rdan)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_USUARIO)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/SEU_USUARIO)
--->
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supp3rdan)
+<details>
+<summary>📊 Atividade no GitHub</summary>
 
-<div align="center">
+<br/>
+
+<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub" width="49%" />
+<img src="https://github.com/supp3rdan/supp3rdan/raw/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Linguagens por repositório" width="49%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supp3rdan/supp3rdan/output/github-contribution-grid-snake-dark.svg" />
@@ -108,10 +97,4 @@ Hoje meu foco é o desenvolvimento **full stack com React, Next.js e TypeScript*
   <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/supp3rdan/supp3rdan/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=supp3rdan&label=Visualiza%C3%A7%C3%B5es&color=94e2d5&style=for-the-badge" alt="Visualizações do perfil" />
-
-<sub>Feito por <a href="https://github.com/supp3rdan">supp3rdan</a></sub>
-
-</div>
+</details>
